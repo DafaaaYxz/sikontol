@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WORLD BRAIN // PROTOKOL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap" rel="stylesheet">
+    <script>
+      // Process Polyfill for Browser Environment to prevent crash
+      window.process = window.process || { env: { API_KEY: '' } };
+    </script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'wb-black': '#000000',
+              'wb-panel': '#050505',
+              'wb-border': '#1A1A1A',
+              'wb-green': '#00FF41', // Modern terminal green
+              'wb-red': '#FF0033',   // Modern alert red
+              'wb-pink': '#FF0080',  // Modern neon pink for Miku
+              'wb-cyan': '#00F0FF',  // Cyber Blue
+              'wb-purple': '#BD00FF', // Cyber Purple
+            },
+            fontFamily: {
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+            animation: {
+              'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #000000;
+        color: #ffffff;
+        font-family: 'JetBrains Mono', monospace;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #1A1A1A; 
+        border: 1px solid #333;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #00FF41; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@0.0.21"
+  }
+}
+</script>
+</head>
+  <body>
+<div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  </body>
+</html>
